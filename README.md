@@ -5,7 +5,7 @@ This project trains and evaluates PyTorch neural network regression models to pr
 
 ## Team Members
 - Fahreddin Öztürk
-- [Grup Arkadaşının Adı Soyadı]
+- Taylan Akaslan
 
 ## Dataset
 - **Name:** Auto MPG (UCI Machine Learning Repository, `id=9`)
