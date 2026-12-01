@@ -1,16 +1,18 @@
-# Car Fuel Economy (Auto MPG) — PyTorch Regression
+# Car Fuel Economy (Auto MPG)
 
 ## Project Overview
-This project trains and evaluates PyTorch neural network regression models to predict fuel economy (miles per gallon, `mpg`) on the Auto MPG dataset (1970–1982).
+This project trains and evaluates neural network regression models in PyTorch to predict car fuel economy in miles per gallon using the Auto MPG dataset[cite: 1, 5].
 
 ## Team Members
 - Fahreddin Öztürk
 - Taylan Akaslan
 
 ## Dataset
-- **Name:** Auto MPG (UCI Machine Learning Repository, `id=9`)
-- **Size:** 398 cars, 7 input features (`cylinders`, `displacement`, `horsepower`, `weight`, `acceleration`, `model year`, `origin`) and target `mpg`
+- Auto MPG from UCI Machine Learning Repository (`id=9`)
+- 398 cars, 7 input features, target `mpg`[cite: 1, 5]
 
 ## Final Results
-- **Baseline Model (Test Set):** MAE = `TBD`, R² = `TBD`
-- **Improved Model (Test Set):** MAE = `TBD`, R² = `TBD`
+- Baseline model test MAE: pending
+- Baseline model test R2: pending
+- Improved model test MAE: pending
+- Improved model test R2: pending
