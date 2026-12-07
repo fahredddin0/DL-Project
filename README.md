@@ -13,7 +13,10 @@ This project trains and evaluates PyTorch neural network regression models to pr
 - 11 input features after one-hot encoding `origin` and adding `power_to_weight` and `disp_per_cyl` ratios, target `mpg`
 
 ## Final Results
-- Baseline model test MAE: 1.6456
-- Baseline model test R2: 0.9112
-- Improved model test MAE: 1.5014
-- Improved model test R2: 0.9214
+
+| Version | Features | Model | Test MAE | Test R2 |
+| :--- | :---: | :--- | :---: | :---: |
+| Initial Run | 7 | Baseline | 1.5606 | 0.9206 |
+| Initial Run | 7 | Improved | 1.7508 | 0.9057 |
+| Final Run | 11 | Baseline | 1.6456 | 0.9112 |
+| Final Run | 11 | Improved | **1.5014** | **0.9214** |
